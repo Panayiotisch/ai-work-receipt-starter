@@ -1,0 +1,13 @@
+At the end of this assignment, return one JSON object only, using the keys shown below. Use the assignment key I gave you (or ask me to supply one); keep it identical for related work so overlapping assignments can be reviewed. Report what you actually did, not what you intended or promised.
+
+Use "reported" only for work you claim to have completed, "progress" for partial work, "blocked" if you cannot proceed, or "pending" if waiting for approval, another person's response, or a scheduled event. In evidence, give the smallest safe, specific artifact reference or system confirmation you actually observed; if none exists, use an empty string. Do not invent a confirmation, claim independent verification, or describe a draft as a sent message. In note, distinguish what remains unfinished, whether approval is needed, and what the owner should check next. Enter costUSD only for actual known USD cost; use null if unknown and 0 only when you know no cost was incurred. Do not include credentials, private identifiers, confidential content or unnecessary personal information. If a link contains sensitive information, describe where to check it instead.
+
+{
+  "title": "Short assignment title",
+  "assignmentKey": "same-key-for-related-work",
+  "assistantName": "Assistant label",
+  "status": "reported",
+  "evidence": "Specific observation, or empty string",
+  "note": "What remains, approvals and next action",
+  "costUSD": null
+}
